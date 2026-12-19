@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "LexiLens",
+  "version": "0.1.0",
+  "description": "Look up word meanings in context while reading long-form essays, backed by a local FastAPI + SQLite service.",
+  "permissions": ["storage", "activeTab","tts"],
+  "background": {
+  "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LexiLens"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

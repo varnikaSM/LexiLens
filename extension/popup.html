@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LexiLens</title>
+  <style>
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 12px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 13px;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .status {
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+    .status.ok { color: #4ade80; }
+    .status.err { color: #f87171; }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+    .btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    button {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button:hover { background: #334155; }
+    #msg {
+      font-size: 11.5px;
+      color: #cbd5e1;
+      min-height: 16px;
+      margin: 6px 0;
+      white-space: pre-wrap;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+      max-height: 150px;
+      overflow-y: auto;
+      border-top: 1px solid #1e293b;
+    }
+    li {
+      padding: 6px 0;
+      border-bottom: 1px solid #1e293b;
+      font-size: 12px;
+    }
+    .word { font-weight: 600; color: #93c5fd; }
+    .badge { font-size: 10px; color: #fbbf24; margin-left: 4px; }
+  </style>
+</head>
+<body>
+  <h1>
+    <span>LexiLens</span>
+    <span id="status" class="status">checking...</span>
+  </h1>
+
+  <label class="row">
+    <span>Highlight saved words</span>
+    <input type="checkbox" id="toggle-highlight" />
+  </label>
+
+  <div class="btns">
+    <button type="button" id="send-digest">Send Digest</button>
+    <button type="button" id="send-quiz">Send Quiz</button>
+  </div>
+
+  <div id="msg"></div>
+  <ul id="recent-words"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>

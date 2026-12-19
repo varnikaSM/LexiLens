@@ -1,0 +1,60 @@
+.lexilens-highlight {
+  border-bottom: 1.5px dotted #2563eb;
+  background-color: rgba(37, 99, 235, 0.08);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+#lexilens-card {
+  position: fixed;
+  z-index: 2147483647;
+  max-width: 340px;
+  width: calc(100vw - 24px);
+  background: #111827;
+  color: #f9fafb;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+#lexilens-card .ll-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+#lexilens-card .ll-word {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+#lexilens-card .ll-actions button {
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+#lexilens-card .ll-actions button:hover {
+  background: #374151;
+}
+
+#lexilens-card .ll-meaning {
+  color: #e5e7eb;
+  margin-bottom: 6px;
+}
+
+#lexilens-card .ll-meta {
+  font-size: 11.5px;
+  color: #9ca3af;
+}
