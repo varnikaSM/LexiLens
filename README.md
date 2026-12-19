@@ -5,7 +5,7 @@ Local-first Chrome Manifest V3 extension and FastAPI backend for context-aware w
 ## Features
 
 * **Context-aware lookups:** Uses spaCy (`en_core_web_sm`) to resolve lemmas and parts of speech from the surrounding paragraph, filtering dictionary/WordNet senses and caching by context hash in SQLite (`words.db`).
-* **Optional LLM disambiguation:** Supports zero-LLM baseline mode as well as optional context notes and sense grounding via local Ollama or an OpenAI-compatible API.
+* **Optional LLM disambiguation:** Supports zero-LLM baseline mode as well as optional context notes and sense grounding via local Ollama or an OpenAI-compatible API. Ollama model is not supported yet. 
 * **Extension UX:** Highlight words in essays for an inline card, toggle bookmarks with live page highlighting, replay pronunciation via `chrome.tts`, and manage saved words from the popup.
 * **Scheduled review:** APScheduler jobs for daily bookmarked-word digests and weekly masked-context quizzes (plus WhatsApp-style summary formatting).
 
